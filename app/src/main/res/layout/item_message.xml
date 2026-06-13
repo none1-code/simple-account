@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI对话消息布局 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- 用户消息（右对齐） -->
+    <TextView
+        android:id="@+id/tvUserMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:background="#1976D2"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:padding="12dp"
+        android:maxWidth="280dp"
+        android:visibility="gone" />
+
+    <!-- AI回复（左对齐） -->
+    <TextView
+        android:id="@+id/tvAiMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:background="#F5F5F5"
+        android:textColor="#333333"
+        android:textSize="15sp"
+        android:padding="12dp"
+        android:maxWidth="280dp"
+        android:visibility="gone" />
+
+    <!-- 加载状态 -->
+    <TextView
+        android:id="@+id/tvLoading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:text="AI 正在思考..."
+        android:textColor="#999999"
+        android:textSize="14sp"
+        android:padding="12dp"
+        android:visibility="gone" />
+
+</LinearLayout>

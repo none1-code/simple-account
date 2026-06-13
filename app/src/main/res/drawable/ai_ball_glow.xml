@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI悬浮球发光效果 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- 渐变发光效果 -->
+    <gradient
+        android:type="radial"
+        android:gradientRadius="30dp"
+        android:startColor="#4064B5F7"
+        android:centerColor="#2064B5F7"
+        android:endColor="#00000000" />
+</shape>

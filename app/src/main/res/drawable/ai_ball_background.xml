@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AI悬浮球按钮背景 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- 渐变背景 -->
+    <gradient
+        android:type="linear"
+        android:angle="135"
+        android:startColor="#64B5F7"
+        android:endColor="#1976D2" />
+    
+    <!-- 边框 -->
+    <stroke
+        android:width="2dp"
+        android:color="#FFFFFF" />
+</shape>
